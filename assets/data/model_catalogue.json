@@ -1,0 +1,363 @@
+[
+    {
+        "id":  "SmolLM2-135M-Instruct",
+        "name":  "SmolLM2-135M-Instruct",
+        "provider":  "HuggingFaceTB",
+        "repo":  "bartowski/SmolLM2-135M-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "llama",
+        "context":  8192,
+        "parameters":  134515008,
+
+        "file":  "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+        "bytes":  105454432,
+        "hash":  "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+        "url":  "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/SmolLM2-135M-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "HuggingFaceTB instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "SmolLM2-360M-Instruct",
+        "name":  "SmolLM2-360M-Instruct",
+        "provider":  "HuggingFaceTB",
+        "repo":  "bartowski/SmolLM2-360M-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "llama",
+        "context":  8192,
+        "parameters":  361821120,
+
+        "file":  "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+        "bytes":  270590880,
+        "hash":  "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+        "url":  "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "HuggingFaceTB instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Qwen2.5-0.5B-Instruct",
+        "name":  "Qwen2.5-0.5B-Instruct",
+        "provider":  "Qwen",
+        "repo":  "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "qwen2",
+        "context":  32768,
+        "parameters":  494032768,
+
+        "file":  "Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+        "bytes":  397808192,
+        "hash":  "6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653",
+        "url":  "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF/resolve/41ba88dbac95fed2528c92514c131d73eb5a174b/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Qwen instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Llama-3.2-1B-Instruct",
+        "name":  "Llama-3.2-1B-Instruct",
+        "provider":  "meta-llama",
+        "repo":  "bartowski/Llama-3.2-1B-Instruct-GGUF",
+        "license":  "llama3.2",
+        "languages":  [
+                          "en",
+                          "de",
+                          "fr",
+                          "it",
+                          "pt",
+                          "hi",
+                          "es",
+                          "th"
+                      ],
+        "architecture":  "llama",
+        "context":  131072,
+        "parameters":  1235814432,
+
+        "file":  "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+        "bytes":  807694464,
+        "hash":  "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83",
+        "url":  "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/resolve/067b946cf014b7c697f3654f621d577a3e3afd1c/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "meta-llama instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "TinyLlama-1.1B-Chat-v1.0",
+        "name":  "TinyLlama-1.1B-Chat-v1.0",
+        "provider":  "TinyLlama",
+        "repo":  "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "llama",
+        "context":  2048,
+        "parameters":  1100048384,
+
+        "file":  "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+        "bytes":  668788096,
+        "hash":  "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+        "url":  "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/resolve/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "TinyLlama instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Qwen2.5-1.5B-Instruct",
+        "name":  "Qwen2.5-1.5B-Instruct",
+        "provider":  "Qwen",
+        "repo":  "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "qwen2",
+        "context":  32768,
+        "parameters":  1543714304,
+
+        "file":  "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+        "bytes":  986048768,
+        "hash":  "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+        "url":  "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Qwen instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "SmolLM2-1.7B-Instruct",
+        "name":  "SmolLM2-1.7B-Instruct",
+        "provider":  "HuggingFaceTB",
+        "repo":  "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "llama",
+        "context":  8192,
+        "parameters":  1711376384,
+
+        "file":  "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+        "bytes":  1055609824,
+        "hash":  "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+        "url":  "https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF/resolve/1f03464768bfcc0319fc50da8ff5fb20b6417ba2/SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "HuggingFaceTB instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "gemma-2-2b-it",
+        "name":  "gemma-2-2b-it",
+        "provider":  "google",
+        "repo":  "bartowski/gemma-2-2b-it-GGUF",
+        "license":  "gemma",
+        "languages":  [
+
+                      ],
+        "architecture":  "gemma2",
+        "context":  8192,
+        "parameters":  2614341888,
+
+        "file":  "gemma-2-2b-it-Q4_K_M.gguf",
+        "bytes":  1708582752,
+        "hash":  "e0aee85060f168f0f2d8473d7ea41ce2f3230c1bc1374847505ea599288a7787",
+        "url":  "https://huggingface.co/bartowski/gemma-2-2b-it-GGUF/resolve/855f67caed130e1befc571b52bd181be2e858883/gemma-2-2b-it-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "google instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "gemma-3-1b-it",
+        "name":  "gemma-3-1b-it",
+        "provider":  "google",
+        "repo":  "unsloth/gemma-3-1b-it-GGUF",
+        "license":  "gemma",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "gemma3",
+        "context":  32768,
+        "parameters":  999885952,
+
+        "file":  "gemma-3-1b-it-Q4_K_M.gguf",
+        "bytes":  806058272,
+        "hash":  "8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd",
+        "url":  "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF/resolve/f0b45be0aac41bd6a100a4b5734cad5f67255bfb/gemma-3-1b-it-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "google instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Llama-3.2-3B-Instruct",
+        "name":  "Llama-3.2-3B-Instruct",
+        "provider":  "meta-llama",
+        "repo":  "bartowski/Llama-3.2-3B-Instruct-GGUF",
+        "license":  "llama3.2",
+        "languages":  [
+                          "en",
+                          "de",
+                          "fr",
+                          "it",
+                          "pt",
+                          "hi",
+                          "es",
+                          "th"
+                      ],
+        "architecture":  "llama",
+        "context":  131072,
+        "parameters":  3212749888,
+
+        "file":  "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "bytes":  2019377696,
+        "hash":  "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+        "url":  "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "meta-llama instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Qwen2.5-3B-Instruct",
+        "name":  "Qwen2.5-3B-Instruct",
+        "provider":  "Qwen",
+        "repo":  "bartowski/Qwen2.5-3B-Instruct-GGUF",
+        "license":  "other",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "qwen2",
+        "context":  32768,
+        "parameters":  3085938688,
+
+        "file":  "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+        "bytes":  1929903264,
+        "hash":  "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94",
+        "url":  "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Qwen instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Phi-3-mini-4k-instruct",
+        "name":  "Phi-3-mini-4k-instruct",
+        "provider":  "Microsoft",
+        "repo":  "bartowski/Phi-3-mini-4k-instruct-GGUF",
+        "license":  "mit",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "phi3",
+        "context":  4096,
+        "parameters":  3821079552,
+
+        "file":  "Phi-3-mini-4k-instruct-Q4_K_M.gguf",
+        "bytes":  2393231360,
+        "hash":  "28a89b4ddb5766355f24e362ae4078b4c35b9ca9568df5fc9e6d9aeee4dee834",
+        "url":  "https://huggingface.co/bartowski/Phi-3-mini-4k-instruct-GGUF/resolve/e1447f6da0be91f91683c5d19f938d4f51122d88/Phi-3-mini-4k-instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Microsoft instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Qwen3-4B",
+        "name":  "Qwen3-4B",
+        "provider":  "Qwen",
+        "repo":  "unsloth/Qwen3-4B-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "qwen3",
+        "context":  40960,
+        "parameters":  4022468096,
+
+        "file":  "Qwen3-4B-Q4_K_M.gguf",
+        "bytes":  2497281312,
+        "hash":  "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a",
+        "url":  "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Qwen instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Mistral-7B-Instruct-v0.3",
+        "name":  "Mistral-7B-Instruct-v0.3",
+        "provider":  "Mistral AI",
+        "repo":  "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+
+                      ],
+        "architecture":  "llama",
+        "context":  32768,
+        "parameters":  7248023552,
+
+        "file":  "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+        "bytes":  4372812000,
+        "hash":  "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+        "url":  "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Mistral AI instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Qwen2.5-7B-Instruct",
+        "name":  "Qwen2.5-7B-Instruct",
+        "provider":  "Qwen",
+        "repo":  "bartowski/Qwen2.5-7B-Instruct-GGUF",
+        "license":  "apache-2.0",
+        "languages":  [
+                          "en"
+                      ],
+        "architecture":  "qwen2",
+        "context":  32768,
+        "parameters":  7615616512,
+
+        "file":  "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+        "bytes":  4683074240,
+        "hash":  "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+        "url":  "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/8911e8a47f92bac19d6f5c64a2e2095bd2f7d031/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "Qwen instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+    {
+        "id":  "Meta-Llama-3.1-8B-Instruct",
+        "name":  "Meta-Llama-3.1-8B-Instruct",
+        "provider":  "meta-llama",
+        "repo":  "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+        "license":  "llama3.1",
+        "languages":  [
+                          "en",
+                          "de",
+                          "fr",
+                          "it",
+                          "pt",
+                          "hi",
+                          "es",
+                          "th"
+                      ],
+        "architecture":  "llama",
+        "context":  131072,
+        "parameters":  8030261312,
+
+        "file":  "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+        "bytes":  4920739232,
+        "hash":  "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+        "url":  "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/bf5b95e96dac0462e2a09145ec66cae9a3f12067/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+        "quant":  "Q4_K_M",
+        "description":  "meta-llama instruction-tuned text model for local conversation, rewriting and short answers. Verify factual answers independently."
+    },
+{
+    "id": "Qwen2.5-Coder-0.5B-Instruct",
+    "name": "Qwen2.5-Coder-0.5B-Instruct",
+    "provider": "Qwen",
+    "repo": "bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "license": "apache-2.0",
+    "languages": [
+        "en"
+    ],
+    "architecture": "qwen2",
+    "context": 32768,
+    "parameters": 494032768,
+
+    "file": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "bytes": 397808288,
+    "hash": "0128e77564e43d40682f82d7ebe8a9abdf0c24c8f55fa85629f8cc156b1b6560",
+    "url": "https://huggingface.co/bartowski/Qwen2.5-Coder-0.5B-Instruct-GGUF/resolve/69a2c192eed24297fb09a34d8ba948b8624cc3e2/Qwen2.5-Coder-0.5B-Instruct-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "description": "Compact local coding model for SVG illustrations in Chat, code snippets and chat."
+}
+]
