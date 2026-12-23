@@ -99,33 +99,7 @@ The project focuses on Edge AI, privacy-focused computing, mobile artificial int
 - Recover interrupted model imports.
 - Store model weights in private application storage.
 
-### 5. Offline PDF Intelligence
-
-- Attach PDF documents to conversations.
-- Extract document text directly on the device.
-- Retrieve relevant passages based on user questions.
-- Generate answers using extracted document context.
-- Analyze documents without uploading them to external AI services.
-
-### 6. Local Image Intelligence
-
-- Attach images to conversations.
-- Perform local image label extraction.
-- Extract text using Optical Character Recognition (OCR).
-- Provide extracted image information to language models.
-- Store extracted information with conversation history.
-
-Image processing uses local labels and text extraction rather than native multimodal language model inference.
-
-### 7. AI-Powered Illustration Generation
-
-- Generate simple vector illustrations using Qwen2.5-Coder.
-- Convert natural-language instructions into SVG content.
-- Validate generated SVG content.
-- Rasterize validated SVG illustrations into PNG images.
-- Display generated illustrations within conversations.
-
-### 8. Advanced Inference Configuration
+### 5. Advanced Inference Configuration
 
 - Configurable CPU thread count.
 - Adjustable context window.
@@ -136,7 +110,7 @@ Image processing uses local labels and text extraction rather than native multim
 - Custom system prompts.
 - Configurable default language model.
 
-### 9. User Interface and Customization
+### 6. User Interface and Customization
 
 - Light, dark and system themes.
 - Customizable chat text size.
@@ -149,25 +123,26 @@ Image processing uses local labels and text extraction rather than native multim
 
 The application includes 17 revision-pinned GGUF language models from multiple AI research organizations.
 
-| Model | Parameters | Download Size | Quantization |
-|---|---:|---:|---|
-| SmolLM2-135M-Instruct | 135M | 105.5 MB | Q4_K_M |
-| SmolLM2-360M-Instruct | 362M | 270.6 MB | Q4_K_M |
-| Qwen2.5-0.5B-Instruct | 0.49B | 397.8 MB | Q4_K_M |
-| Qwen2.5-Coder-0.5B-Instruct | 0.49B | 397.8 MB | Q4_K_M |
-| TinyLlama-1.1B-Chat-v1.0 | 1.10B | 668.8 MB | Q4_K_M |
-| Gemma-3-1B-IT | 1.00B | 806.1 MB | Q4_K_M |
-| Llama-3.2-1B-Instruct | 1.24B | 807.7 MB | Q4_K_M |
-| Qwen2.5-1.5B-Instruct | 1.54B | 986.0 MB | Q4_K_M |
-| SmolLM2-1.7B-Instruct | 1.71B | 1,055.6 MB | Q4_K_M |
-| Gemma-2-2B-IT | 2.61B | 1,708.6 MB | Q4_K_M |
-| Qwen2.5-3B-Instruct | 3.09B | 1,929.9 MB | Q4_K_M |
-| Llama-3.2-3B-Instruct | 3.21B | 2,019.4 MB | Q4_K_M |
-| Phi-3-Mini-4K-Instruct | 3.82B | 2,393.2 MB | Q4_K_M |
-| Qwen3-4B | 4.02B | 2,497.3 MB | Q4_K_M |
-| Mistral-7B-Instruct-v0.3 | 7.25B | 4,372.8 MB | Q4_K_M |
-| Qwen2.5-7B-Instruct | 7.62B | 4,683.1 MB | Q4_K_M |
-| Meta-Llama-3.1-8B-Instruct | 8.03B | 4,920.7 MB | Q4_K_M |
+| Model | Parameters | Download Size |
+|---|---:|---:|
+| SmolLM2-135M-Instruct | 135M | 105.5 MB |
+| SmolLM2-360M-Instruct | 362M | 270.6 MB |
+| Qwen2.5-0.5B-Instruct | 0.49B | 397.8 MB |
+| Qwen2.5-Coder-0.5B-Instruct | 0.49B | 397.8 MB |
+| TinyLlama-1.1B-Chat-v1.0 | 1.10B | 668.8 MB |
+| Gemma-3-1B-IT | 1.00B | 806.1 MB |
+| Llama-3.2-1B-Instruct | 1.24B | 807.7 MB |
+| Qwen2.5-1.5B-Instruct | 1.54B | 986.0 MB |
+| SmolLM2-1.7B-Instruct | 1.71B | 1,055.6 MB |
+| Gemma-2-2B-IT | 2.61B | 1,708.6 MB |
+| Qwen2.5-3B-Instruct | 3.09B | 1,929.9 MB |
+| Llama-3.2-3B-Instruct | 3.21B | 2,019.4 MB |
+| Phi-3-Mini-4K-Instruct | 3.82B | 2,393.2 MB |
+| Qwen3-4B | 4.02B | 2,497.3 MB |
+| Mistral-7B-Instruct-v0.3 | 7.25B | 4,372.8 MB |
+| Qwen2.5-7B-Instruct | 7.62B | 4,683.1 MB |
+| Meta-Llama-3.1-8B-Instruct | 8.03B | 4,920.7 MB |
+
 
 ### Supported Model Families
 
