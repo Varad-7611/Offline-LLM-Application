@@ -37,19 +37,22 @@ The project focuses on Edge AI, privacy-focused computing, mobile artificial int
 - Support for custom GGUF model imports.
 - Persistent local conversation history.
 
-## Application Screenshots
 
-<div align="center">
-  <img src="screenshots/splash.jpg" width="220"/>
-  <img src="screenshots/chat.jpg" width="220"/>
-  <img src="screenshots/explore.jpg" width="220"/>
-</div>
+## 📱 Application Screenshots
 
-<div align="center">
-  <img src="screenshots/library.jpg" width="220"/>
-  <img src="screenshots/home.jpg" width="220"/>
-  <img src="screenshots/settings.jpg" width="220"/>
-</div>
+<p align="center">
+  <img width="220" src="https://github.com/user-attachments/assets/189cf007-f43d-464d-8252-54eb7c7062fe" />
+  <img width="220" src="https://github.com/user-attachments/assets/479afae7-b6ef-4b13-99c9-1b88654551a3" />
+  <img width="220" src="https://github.com/user-attachments/assets/e3e646bb-fc1b-459a-b810-7c58326f29ef" />
+</p>
+
+<p align="center">
+  <img width="220" src="https://github.com/user-attachments/assets/1763f06d-9cfd-40aa-ab8d-eca30969214e" />
+  <img width="220" src="https://github.com/user-attachments/assets/8ff317b1-fa7f-45ba-8416-13957651e934" />
+  <img width="220" src="https://github.com/user-attachments/assets/af5e83e2-029b-497e-bacd-03c9525388ab" />
+</p>
+
+
 
 ## Key Features
 
